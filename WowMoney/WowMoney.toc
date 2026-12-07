@@ -1,0 +1,20 @@
+## Interface: 16001
+## Title: WowMoney - 无限拍卖助手
+## Notes: 读取 Auctionator 行情，分析低买高卖、制造利润、分解套利、NPC 套利与专业配方收益
+## Notes-zhCN: 读取 Auctionator 行情，分析低买高卖、制造利润、分解套利、NPC 套利与专业配方收益
+## Author: WowMoney
+## Version: 1.0.1
+## SavedVariables: WowMoneyDB
+## OptionalDeps: Auctionator
+## AllowLoadGameType: camelot
+## X-Category: Auction House
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+
+Data.lua
+Core.lua
+Auctionator.lua
+Analysis.lua
+Chart.lua
+UI.lua
+Settings.lua
+Commands.lua

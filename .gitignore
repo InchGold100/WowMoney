@@ -1,0 +1,23 @@
+# WorkBuddy 本地工作记忆（含个人上下文，不入库）
+.workbuddy/
+
+# 另一个子项目：WowRP（独立插件 + AI 桥接）
+WowRP/
+tests/test_rp.lua
+tests/test_rp_ui.lua
+tools/package_rp.sh
+tools/test_rp.sh
+tools/dump_rp_export.lua
+
+# 下载缓存，由 tools/build_data.py 重新生成
+tools/cache/
+
+# 打包产物，用 tools/package*.sh 生成
+dist/*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

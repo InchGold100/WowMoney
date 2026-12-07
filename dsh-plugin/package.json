@@ -1,0 +1,38 @@
+{
+  "name": "@local/wowmoney-web",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "description": "WowMoney web page for World of Warcraft: Forever auction data.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./data.js": "./data.js"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "data.js",
+    "lib/lua.js",
+    "lib/analyze.js",
+    "lib/source.js",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}

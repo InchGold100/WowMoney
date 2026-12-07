@@ -1,0 +1,4 @@
+- insert:
+    - id: wowmoney-web
+      name: '@local/wowmoney-web'
+      config: {}
